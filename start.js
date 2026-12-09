@@ -1165,13 +1165,20 @@ const buildOtpTextAndMarkup = ({ number, code, service, d, text }) => {
     const maskedSpoiler = digits ? maskNumberSpoilerRich(digits) : `<tg-spoiler>${esc(String(number || '-'))}</tg-spoiler>`;
     const cleanCodeCopy = code ? String(code).replace(/\s+/g, '') : '';
     const smsBody = esc(potong(String(text || '').trim() || `Your ${svcLabel} code: ${cleanCodeCopy || '-'}`, 300));
+    const transaksiSebelumnya = (db.otp_sent_history || []).some(h =>
+        normalizeDigits(h.number) === digits
+    );
+    
+    const teksPesan = totalTransaksi === 0
+        ? 'ANJAY RCV BOS AWAS TEMPO'
+        : `ANJAY K${totalTransaksi + 1} RCV BOS AWAS TEMPO`;
 
     let html = `<h3><b>${flag} ${esc(negaraLabel)} • 🔔 ${esc(tag)}</b></h3>\n<hr/>\n`;
     html += `<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;text-align:left;">\n`;
     html += `<tr><td style="padding:6px 8px;white-space:nowrap;"> <b>Nomor</b></td><td style="padding:6px 8px;word-break:break-word;"><code>${maskedSpoiler}</code></td></tr>\n`;
     html += `<tr><td style="padding:6px 8px;white-space:nowrap;"><b>Prefix</b></td><td style="padding:6px 8px;word-break:break-word;"><tg-spoiler>${prefix}</tg-spoiler></td></tr>\n`;
     if (cleanCodeCopy) {
-        html += `<tr><td style="padding:6px 8px;white-space:nowrap;"><b>Pesan</b></td><td style="padding:6px 8px;word-break:break-word;">😎<b>ANJAY RCV BOS AWAS TEMPO</b></td></tr>\n`;
+        html += `<tr><td style="padding:6px 8px;white-space:nowrap;"><b>Pesan</b></td><td style="padding:6px 8px;word-break:break-word;">😎<b>${teksPesan}</b></td></tr>\n`;
     }
     html += `</table>\n<hr/>\n` + footer();
 
