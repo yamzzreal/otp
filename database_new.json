@@ -1,0 +1,160 @@
+{
+  "users": {
+    "8920279824": {
+      "name": "BIJI",
+      "username": "csokey",
+      "joined": "2026-12-08T19:43:14.618Z",
+      "id": "8920279824"
+    },
+    "8302590435": {
+      "name": "dev",
+      "username": "Develongper",
+      "joined": "2026-12-09T18:05:21.473Z",
+      "id": "8302590435"
+    }
+  },
+  "otp_groups": [
+    "-1003998838879"
+  ],
+  "otp_cache": [],
+  "otp_sent_history": [
+    {
+      "number": "22679090029",
+      "code": "745-712",
+      "service": "WhatsApp",
+      "raw": "<#> Votre compte WhatsApp Business sera enregistré sur un nouvel appareil\n\nNe donnez ce code à personne\nVotre code WhatsApp Business: 745-712\nrJbA/XP1K+V",
+      "source": "VisionSMS API",
+      "receivedAt": "2026-12-09T20:55:24Z",
+      "time": 1796849738609,
+      "sentAt": 1796849740930
+    },
+    {
+      "number": "22679920151",
+      "code": "985-708",
+      "service": "WhatsApp",
+      "raw": "<#> Code WhatsApp : 985-708\nNe partagez pas ce code\n4sgLq1p5sV6",
+      "source": "VisionSMS API",
+      "receivedAt": "2026-12-09T20:15:14Z",
+      "time": 1796847332425,
+      "sentAt": 1796847335722
+    },
+    {
+      "number": "22679711358",
+      "code": "555-995",
+      "service": "WhatsApp",
+      "raw": "<#> Code WhatsApp Business : 555-995\nNe partagez pas ce code\nrJbA/XP1K+V",
+      "source": "VisionSMS API",
+      "receivedAt": "2026-12-09T19:58:04Z",
+      "time": 1796846296827,
+      "sentAt": 1796846298762
+    },
+    {
+      "number": "22658622651",
+      "code": "864-294",
+      "service": "WhatsApp",
+      "raw": "<#> Votre compte WhatsApp sera enregistré sur un nouvel appareil\n\nNe donnez ce code à personne\nVotre code WhatsApp : 864-294\n4sgLq1p5sV6",
+      "source": "Real Test Forward",
+      "receivedAt": "2026-12-09T18:26:42Z",
+      "time": 1796844733672,
+      "sentAt": 1796844733672
+    },
+    {
+      "number": "6288123451273",
+      "code": "808-780",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 808-780\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796843142054,
+      "time": 1796843142054,
+      "sentAt": 1796843142054
+    },
+    {
+      "number": "212648155371",
+      "code": "218-795",
+      "service": "WhatsApp",
+      "raw": "<#> Votre compte WhatsApp Business sera enregistré sur un nouvel appareil\n\nNe donnez ce code à personne\nVotre code WhatsApp Business: 218-795\nrJbA/XP1K+V",
+      "source": "VisionSMS API",
+      "receivedAt": "2026-12-09T17:56:39Z",
+      "time": 1796839004659,
+      "sentAt": 1796839011903
+    },
+    {
+      "number": "6288123451273",
+      "code": "915-345",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 915-345\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796835777973,
+      "time": 1796835777973,
+      "sentAt": 1796835777973
+    },
+    {
+      "number": "6288123451273",
+      "code": "597-241",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 597-241\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796834910607,
+      "time": 1796834910607,
+      "sentAt": 1796834910607
+    },
+    {
+      "number": "6288123451273",
+      "code": "252-306",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 252-306\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796834339276,
+      "time": 1796834339277,
+      "sentAt": 1796834339277
+    },
+    {
+      "number": "6288123451273",
+      "code": "689-263",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 689-263\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796834180307,
+      "time": 1796834180307,
+      "sentAt": 1796834180307
+    },
+    {
+      "number": "6288123451273",
+      "code": "960-141",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 960-141\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796833822062,
+      "time": 1796833822062,
+      "sentAt": 1796833822062
+    },
+    {
+      "number": "6288123451273",
+      "code": "304-733",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 304-733\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796833088270,
+      "time": 1796833088270,
+      "sentAt": 1796833088270
+    },
+    {
+      "number": "6288123451273",
+      "code": "895-404",
+      "service": "WhatsApp",
+      "raw": "Your WhatsApp code: 895-404\nDon't share this code with others",
+      "source": "Manual Test",
+      "receivedAt": 1796760341109,
+      "time": 1796760341109,
+      "sentAt": 1796760341109
+    }
+  ],
+  "config": {
+    "notification_group_ids": [],
+    "verification_group_ids": [],
+    "is_muted": true
+  },
+  "status_notification_group_ids": [
+    "-1003998838879"
+  ]
+}
