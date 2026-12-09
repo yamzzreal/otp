@@ -1165,9 +1165,9 @@ const buildOtpTextAndMarkup = ({ number, code, service, d, text }) => {
     const maskedSpoiler = digits ? maskNumberSpoilerRich(digits) : `<tg-spoiler>${esc(String(number || '-'))}</tg-spoiler>`;
     const cleanCodeCopy = code ? String(code).replace(/\s+/g, '') : '';
     const smsBody = esc(potong(String(text || '').trim() || `Your ${svcLabel} code: ${cleanCodeCopy || '-'}`, 300));
-    const transaksiSebelumnya = (db.otp_sent_history || []).some(h =>
+    const totalTransaksi = (db.otp_sent_history || []).filter(h =>
         normalizeDigits(h.number) === digits
-    );
+    ).length;
     
     const teksPesan = totalTransaksi === 0
         ? 'ANJAY RCV BOS AWAS TEMPO'
