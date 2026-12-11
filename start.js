@@ -2,9 +2,9 @@ const { Telegraf } = require('telegraf');
 const fs = require('fs');
 const axios = require('axios');
 
-const BOT_TOKEN = '9142883161:AAFx_3ordeLw8KPraS8WaBVVwWbCO4PA7oY';
+const BOT_TOKEN = '9224478046:AAFYaMIXwR-FMGzjphvoAaJu4KuUxZ9OspY';
 const OWNER_ID = '8920279824';
-const BOT_NAME = '𝙱𝙰𝙱𝚄 𝙾𝚃𝙿 𝟸';
+const BOT_NAME = '𝙱𝙰𝙱𝚄 𝙾𝚃𝙿 1';
 const BOT_IMAGE_URL = 'https://files.catbox.moe/m2rc15.png';
 const START_AUDIO_URL = 'https://digital-fuchsia-pwpzoof5.edgeone.dev/';
 const SLIDE_VIDEO_URL = 'https://videotourl.com/videos/1796824973970-4aa29ae4-17ed-4ab6-aa44-a3f0cfcaa0d7.mp4';
